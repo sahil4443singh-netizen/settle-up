@@ -1,0 +1,4 @@
+description,paid_by,amount,split_between
+Hotel,Asha,6000.00,Asha;Ben;Chen
+Dinner,Ben,1500.00,Asha;Ben;Chen
+Taxi,Chen,450.00,Asha;Chen
